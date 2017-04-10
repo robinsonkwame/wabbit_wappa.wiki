@@ -1,0 +1,1 @@
+This fork was primarily made to build off of existing daemonized VW() code while also fixing a small typo in `active_learner.py`, where it should use `active` instead of `active_learning` as a `vw` parameter. This is primarily used on Linux by interacting with the daemon so the use of `pexcept` is largely ignored
